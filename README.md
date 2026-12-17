@@ -40,13 +40,13 @@ pio device monitor
 ```
 
 ## Kompatibilität
-ESP32 mit 4mb
-Domoticz kommunikation über MQTT oder HTTP
-Nur die wichtigesten Daten von den einzelnen Geräten werden abgefragt. und in der WEB-Oberfläche angezeigt.
-Nur Geräte die eine IDX zugewiesen bekommen, werden zum Domoticz übertragen !!
-Im Domoticz müssen DUMMI Devices angelegt werden.
-Enthaltene Gerätetypen: Shelly Gen1 1-/2-Kanal, Shelly Gen2/Pro 1-/2-/3-/4-Kanal, Shelly Pro 3EM, Shelly 3EM Gen1, OpenBeken, OpenDTU (Summe und Einzelwechselrichter), Marstek Venus und Zamel MEW-01 via MQTT.
-16 Slots frei wählbar
+- ESP32 mit 4mb.
+- Domoticz kommunikation über MQTT oder HTTP.
+- Nur die wichtigesten Daten von den einzelnen Geräten werden abgefragt. und in der WEB-Oberfläche angezeigt.
+- Nur Geräte die eine IDX zugewiesen bekommen, werden zum Domoticz übertragen !!
+- Im Domoticz müssen DUMMI Devices angelegt werden.
+- Enthaltene Gerätetypen: Shelly Gen1 1-/2-Kanal, Shelly Gen2/Pro 1-/2-/3-/4-Kanal, Shelly Pro 3EM, Shelly 3EM Gen1, OpenBeken, OpenDTU (Summe und Einzelwechselrichter), Marstek Venus und Zamel MEW-01 via MQTT.
+- 16 Slots frei wählbar.
 
 ## Hinweise
 
